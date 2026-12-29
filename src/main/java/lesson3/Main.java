@@ -18,7 +18,7 @@ public class Main {
         System.out.println(isCashierActive);
 
         cashier2.makeSale(100);
-        System.out.println(cashier2.salesCount);
+//        System.out.println(cashier2.salesCount);
 //        cashier2.name = "Олег";
 //        cashier2.phone = "+38888123456";
 //        cashier2.ipn = "11111";

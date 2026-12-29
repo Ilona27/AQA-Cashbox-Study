@@ -2,11 +2,11 @@ package lesson3;
 
 public class Cashier {
 
-    String name;
-    String phone;
-    String ipn;
-    String status;
-    int salesCount;
+    private String name;
+    private String phone;
+    private String ipn;
+    private String status;
+    private int salesCount;
 
     public Cashier(String name, String phone, String ipn, String status, int salesCount) {
         this.name = name;
@@ -48,5 +48,54 @@ public class Cashier {
 
     public boolean isActive() {
       return "ACTIVE".equals(status);
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        if (name == null || name.isBlank()) {
+            System.out.println("Invalid name");
+            return;
+        }
+
+        this.name = name;
+    }
+
+    public String getPhone() {
+        return phone;
+    }
+
+    public void setPhone(String phone) {
+        if (phone != null && phone.startsWith("+380") && phone.length() == 13) {
+            this.phone = phone;
+        } else {
+            System.out.println("Некоректний номер телефону");
+        }
+    }
+
+    public String getIpn() {
+        return ipn;
+    }
+
+    public void setIpn(String ipn) {
+        this.ipn = ipn;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public int getSalesCount() {
+        return salesCount;
+    }
+
+    public void setSalesCount(int salesCount) {
+        this.salesCount = salesCount;
     }
 }
